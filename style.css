@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  margin: 20px;
+  color: black;
+}
+
+h2 {
+  color: black;
+}
+
+form {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 5px;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid black;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 4px;
+  background-color: rgb(60, 87, 54);
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgb(67, 87, 55);
+}
+
+table {
+  border-collapse: collapse;
+  width: 80%;
+  background-color: white;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px;
+  border: 1px solid black;
+}
+
+th {
+  background-color: rgb(145, 145, 242);
+  color: white;
+}
+
+tr:hover {
+  background-color: rgb(213, 229, 234);
+}
+
+a {
+  text-decoration: none;
+  color: rgb(39, 39, 72);
+}
+
+a:hover {
+  text-decoration: underline;
+}
